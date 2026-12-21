@@ -1,0 +1,8 @@
+# workspace (void-hq-nomad) local ignores
+__pycache__/
+.venv/
+*.pyc
+coverage/
+.direnv/
+.DS_Store
+.env.local
